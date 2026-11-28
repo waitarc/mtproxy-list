@@ -1,20 +1,20 @@
 [
   {
-    "server": "cdncove.com",
-    "port": 443,
-    "secret": "eea9bf6807ab1fccfb24817bcb05189bf3686f66662e7275",
-    "url": "tg://proxy?server=cdncove.com&port=443&secret=eea9bf6807ab1fccfb24817bcb05189bf3686f66662e7275"
+    "server": "strait-of-hormuz.ir.jursdheks.info",
+    "port": 7443,
+    "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+    "url": "tg://proxy?server=strait-of-hormuz.ir.jursdheks.info&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
-    "server": "cdnbarrel.org",
-    "port": 443,
-    "secret": "ee7e417407b715ff26d9fafff34e31a33b686f66662e7275",
-    "url": "tg://proxy?server=cdnbarrel.org&port=443&secret=ee7e417407b715ff26d9fafff34e31a33b686f66662e7275"
+    "server": "strait-of-hormuz.ir.bcsadwtgd.info",
+    "port": 7443,
+    "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+    "url": "tg://proxy?server=strait-of-hormuz.ir.bcsadwtgd.info&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
-    "server": "cdncoast.com",
+    "server": "t1.lava-pro.ru",
     "port": 443,
-    "secret": "eea0802366dd565a104bdfb2f9e390c2d4686f66662e7275",
-    "url": "tg://proxy?server=cdncoast.com&port=443&secret=eea0802366dd565a104bdfb2f9e390c2d4686f66662e7275"
+    "secret": "7u6KFGBDiXosyHifmCJ_Oud0MS5sYXZhLXByby5ydQ",
+    "url": "tg://proxy?server=t1.lava-pro.ru&port=443&secret=7u6KFGBDiXosyHifmCJ_Oud0MS5sYXZhLXByby5ydQ"
   }
 ]
