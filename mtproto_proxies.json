@@ -1,20 +1,20 @@
 [
   {
-    "server": "trial3.proxytale.lol",
-    "port": 443,
-    "secret": "ee70bb8fb64b1557bc8c2a93606902d7e07472616e73706f727432342e7275",
-    "url": "tg://proxy?server=trial3.proxytale.lol&port=443&secret=ee70bb8fb64b1557bc8c2a93606902d7e07472616e73706f727432342e7275"
+    "server": "bimeh.my-moon.co.uk",
+    "port": 8443,
+    "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+    "url": "tg://proxy?server=bimeh.my-moon.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
-    "server": "103.161.35.56",
+    "server": "65.109.11.103",
     "port": 443,
-    "secret": "3XnnAQIAAQAH8AMDhuJMOt0",
-    "url": "tg://proxy?server=103.161.35.56&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0"
+    "secret": "dda67cd6add6276704167526bdea169979",
+    "url": "tg://proxy?server=65.109.11.103&port=443&secret=dda67cd6add6276704167526bdea169979"
   },
   {
-    "server": "194.120.230.120",
+    "server": "freeconnect.lol",
     "port": 443,
-    "secret": "3XnnAQIAAQAH8AMDhuJMOt0",
-    "url": "tg://proxy?server=194.120.230.120&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0"
+    "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
+    "url": "tg://proxy?server=freeconnect.lol&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275"
   }
 ]
