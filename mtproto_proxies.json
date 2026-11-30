@@ -1,20 +1,20 @@
 [
   {
-    "server": "pulse.driftquill.click",
-    "port": 8443,
-    "secret": "7ssKhl_IrYZyGFd8OFurqMtkcml2ZS5nb29nbGUuY29t",
-    "url": "tg://proxy?server=pulse.driftquill.click&port=8443&secret=7ssKhl_IrYZyGFd8OFurqMtkcml2ZS5nb29nbGUuY29t"
-  },
-  {
-    "server": "redflag.cc.tspu.top",
+    "server": "www.zone51.online",
     "port": 443,
-    "secret": "ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363",
-    "url": "tg://proxy?server=redflag.cc.tspu.top&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363"
+    "secret": "eefaf243dd3c6f6d19c3d1feb60c85b0237777772e7a6f6e6535312e6f6e6c696e65",
+    "url": "tg://proxy?server=www.zone51.online&port=443&secret=eefaf243dd3c6f6d19c3d1feb60c85b0237777772e7a6f6e6535312e6f6e6c696e65"
   },
   {
-    "server": "5.222.20.186",
+    "server": "tg8.lava-pro.ru",
+    "port": 443,
+    "secret": "eef03739c4c35cebd9fb87e4508b98d5f07467382e6c6176612d70726f2e7275",
+    "url": "tg://proxy?server=tg8.lava-pro.ru&port=443&secret=eef03739c4c35cebd9fb87e4508b98d5f07467382e6c6176612d70726f2e7275"
+  },
+  {
+    "server": "5.222.43.76",
     "port": 8443,
     "secret": "dd104462821249bd7ac519130220c25d09",
-    "url": "tg://proxy?server=5.222.20.186&port=8443&secret=dd104462821249bd7ac519130220c25d09"
+    "url": "tg://proxy?server=5.222.43.76&port=8443&secret=dd104462821249bd7ac519130220c25d09"
   }
 ]
