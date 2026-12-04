@@ -1,20 +1,20 @@
 [
   {
-    "server": "proxy.nizya.club",
+    "server": "my.1py.ir",
     "port": 443,
-    "secret": "ee05cf8e164f926f4a664b2404d276a1d670726f78792e6e697a79612e636c7562",
-    "url": "tg://proxy?server=proxy.nizya.club&port=443&secret=ee05cf8e164f926f4a664b2404d276a1d670726f78792e6e697a79612e636c7562"
+    "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
+    "url": "tg://proxy?server=my.1py.ir&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b"
   },
   {
-    "server": "5.222.54.117",
-    "port": 7443,
+    "server": "broxy.saatchi.space",
+    "port": 443,
+    "secret": "ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
+    "url": "tg://proxy?server=broxy.saatchi.space&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b"
+  },
+  {
+    "server": "im.dumaniltd.co.uk",
+    "port": 8443,
     "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-    "url": "tg://proxy?server=5.222.54.117&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
-    "server": "matrixxx.vip",
-    "port": 443,
-    "secret": "eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970",
-    "url": "tg://proxy?server=matrixxx.vip&port=443&secret=eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970"
+    "url": "tg://proxy?server=im.dumaniltd.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ"
   }
 ]
