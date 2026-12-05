@@ -1,20 +1,20 @@
 [
   {
-    "server": "cg1.monterentals.me",
+    "server": "teledomen.lol",
     "port": 443,
-    "secret": "dd85dc3d6c2900e59b6f97f68ee7d1e349",
-    "url": "tg://proxy?server=cg1.monterentals.me&port=443&secret=dd85dc3d6c2900e59b6f97f68ee7d1e349"
+    "secret": "ee47865459ee8e60d17b7374b5c7b53d086d6170792e636f6d",
+    "url": "tg://proxy?server=teledomen.lol&port=443&secret=ee47865459ee8e60d17b7374b5c7b53d086d6170792e636f6d"
   },
   {
-    "server": "85.133.219.16",
-    "port": 8443,
-    "secret": "EERighJJvXrFGRMCIMJdCQ",
-    "url": "tg://proxy?server=85.133.219.16&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
+    "server": "samecore.sincevidaokthen.co.uk",
+    "port": 443,
+    "secret": "ca2a359591ad2004613c455c1f4d8d90",
+    "url": "tg://proxy?server=samecore.sincevidaokthen.co.uk&port=443&secret=ca2a359591ad2004613c455c1f4d8d90"
   },
   {
-    "server": "85.133.219.15",
+    "server": "melli.sincevidaokthen.co.uk",
     "port": 8443,
-    "secret": "EERighJJvXrFGRMCIMJdCQ",
-    "url": "tg://proxy?server=85.133.219.15&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
+    "secret": "838619267a919dacbdef5e65f34a1043",
+    "url": "tg://proxy?server=melli.sincevidaokthen.co.uk&port=8443&secret=838619267a919dacbdef5e65f34a1043"
   }
 ]
