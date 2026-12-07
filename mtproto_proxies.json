@@ -1,20 +1,20 @@
 [
   {
-    "server": "135.126.63.100",
+    "server": "ir.margutm.su",
     "port": 443,
-    "secret": "ee7f777ec3324d27248947a8792c016690706574726f766963682e7275",
-    "url": "tg://proxy?server=135.126.63.100&port=443&secret=ee7f777ec3324d27248947a8792c016690706574726f766963682e7275"
+    "secret": "ddb25175e5ec099bc62b4d4ca2dbc46e44",
+    "url": "tg://proxy?server=ir.margutm.su&port=443&secret=ddb25175e5ec099bc62b4d4ca2dbc46e44"
   },
   {
-    "server": "5.222.31.158",
+    "server": "e3fand.fesgheli.co.uk",
     "port": 8443,
-    "secret": "dd104462821249bd7ac519130220c25d09",
-    "url": "tg://proxy?server=5.222.31.158&port=8443&secret=dd104462821249bd7ac519130220c25d09"
+    "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+    "url": "tg://proxy?server=e3fand.fesgheli.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
-    "server": "5.222.12.116",
+    "server": "bimeh.my-moon.co.uk",
     "port": 8443,
-    "secret": "dd104462821249bd7ac519130220c25d09",
-    "url": "tg://proxy?server=5.222.12.116&port=8443&secret=dd104462821249bd7ac519130220c25d09"
+    "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+    "url": "tg://proxy?server=bimeh.my-moon.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ"
   }
 ]
