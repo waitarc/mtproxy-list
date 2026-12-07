@@ -1,20 +1,20 @@
 [
   {
-    "server": "85.133.196.25",
-    "port": 8443,
-    "secret": "EERighJJvXrFGRMCIMJdCQ",
-    "url": "tg://proxy?server=85.133.196.25&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
-    "server": "85.133.196.30",
-    "port": 8443,
-    "secret": "EERighJJvXrFGRMCIMJdCQ",
-    "url": "tg://proxy?server=85.133.196.30&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
-    "server": "cdn.turboass.live",
+    "server": "135.126.63.100",
     "port": 443,
-    "secret": "7lERb0AYorPfyb2ihsUq_p9lZGdlLnR1cmJvYXNzLmxpdmU",
-    "url": "tg://proxy?server=cdn.turboass.live&port=443&secret=7lERb0AYorPfyb2ihsUq_p9lZGdlLnR1cmJvYXNzLmxpdmU"
+    "secret": "ee7f777ec3324d27248947a8792c016690706574726f766963682e7275",
+    "url": "tg://proxy?server=135.126.63.100&port=443&secret=ee7f777ec3324d27248947a8792c016690706574726f766963682e7275"
+  },
+  {
+    "server": "5.222.31.158",
+    "port": 8443,
+    "secret": "dd104462821249bd7ac519130220c25d09",
+    "url": "tg://proxy?server=5.222.31.158&port=8443&secret=dd104462821249bd7ac519130220c25d09"
+  },
+  {
+    "server": "5.222.12.116",
+    "port": 8443,
+    "secret": "dd104462821249bd7ac519130220c25d09",
+    "url": "tg://proxy?server=5.222.12.116&port=8443&secret=dd104462821249bd7ac519130220c25d09"
   }
 ]
