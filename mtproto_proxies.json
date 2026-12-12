@@ -1,20 +1,20 @@
 [
   {
-    "server": "moonbasil.sorrelbay.xyz",
+    "server": "web.surfvpn.app",
     "port": 443,
-    "secret": "eeabbf933a938f8daa01aa18c13178fef9706574726f766963682e7275",
-    "url": "tg://proxy?server=moonbasil.sorrelbay.xyz&port=443&secret=eeabbf933a938f8daa01aa18c13178fef9706574726f766963682e7275"
+    "secret": "dd05b342dcb709535a19824bfd67995ed3",
+    "url": "tg://proxy?server=web.surfvpn.app&port=443&secret=dd05b342dcb709535a19824bfd67995ed3"
   },
   {
-    "server": "flora.kelpmoor.xyz",
-    "port": 8443,
-    "secret": "eeabbf933a938f8daa01aa18c13178fef96f7a6f6e2e7275",
-    "url": "tg://proxy?server=flora.kelpmoor.xyz&port=8443&secret=eeabbf933a938f8daa01aa18c13178fef96f7a6f6e2e7275"
+    "server": "65.109.98.231",
+    "port": 443,
+    "secret": "3XnnAQIAAQAH8AMDhuJMOt0",
+    "url": "tg://proxy?server=65.109.98.231&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0"
   },
   {
-    "server": "tazenafas.dingi3.co.uk",
-    "port": 4455,
-    "secret": "dd104462821249bd7ac519130220c25d09",
-    "url": "tg://proxy?server=tazenafas.dingi3.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09"
+    "server": "65.109.147.39",
+    "port": 443,
+    "secret": "3XnnAQIAAQAH8AMDhuJMOt0",
+    "url": "tg://proxy?server=65.109.147.39&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0"
   }
 ]
