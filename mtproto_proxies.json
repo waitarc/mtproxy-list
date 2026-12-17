@@ -1,20 +1,20 @@
 [
   {
-    "server": "85.133.196.55",
+    "server": "anchorpolar.brenktech.com",
     "port": 8443,
-    "secret": "EERighJJvXrFGRMCIMJdCQ",
-    "url": "tg://proxy?server=85.133.196.55&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
+    "secret": "ee4221a81a2d7e2b542772a118adcd18e9616e63686f72706f6c61722e6272656e6b746563682e636f6d",
+    "url": "tg://proxy?server=anchorpolar.brenktech.com&port=8443&secret=ee4221a81a2d7e2b542772a118adcd18e9616e63686f72706f6c61722e6272656e6b746563682e636f6d"
   },
   {
-    "server": "85.133.196.60",
+    "server": "apple.brenktech.com",
     "port": 8443,
-    "secret": "EERighJJvXrFGRMCIMJdCQ",
-    "url": "tg://proxy?server=85.133.196.60&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
+    "secret": "ee4221a81a2d7e2b542772a118adcd18e96170706c652e6272656e6b746563682e636f6d",
+    "url": "tg://proxy?server=apple.brenktech.com&port=8443&secret=ee4221a81a2d7e2b542772a118adcd18e96170706c652e6272656e6b746563682e636f6d"
   },
   {
-    "server": "85.133.219.49",
-    "port": 8443,
-    "secret": "EERighJJvXrFGRMCIMJdCQ",
-    "url": "tg://proxy?server=85.133.219.49&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
+    "server": "ir-online.strangled.net",
+    "port": 443,
+    "secret": "eeb5632584b493d5859980efc04866e7b469722d6f6e6c696e652e737472616e676c65642e6e6574",
+    "url": "tg://proxy?server=ir-online.strangled.net&port=443&secret=eeb5632584b493d5859980efc04866e7b469722d6f6e6c696e652e737472616e676c65642e6e6574"
   }
 ]
