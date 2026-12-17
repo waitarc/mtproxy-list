@@ -1,20 +1,20 @@
 [
   {
-    "server": "85.133.196.40",
-    "port": 8443,
-    "secret": "EERighJJvXrFGRMCIMJdCQ",
-    "url": "tg://proxy?server=85.133.196.40&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
+    "server": "mobile.prxtg.top",
+    "port": 443,
+    "secret": "ee8ae40a2aa7554a058f3340b6449e4e666d6f62696c652e70727874672e746f70",
+    "url": "tg://proxy?server=mobile.prxtg.top&port=443&secret=ee8ae40a2aa7554a058f3340b6449e4e666d6f62696c652e70727874672e746f70"
   },
   {
-    "server": "85.133.196.35",
-    "port": 8443,
-    "secret": "EERighJJvXrFGRMCIMJdCQ",
-    "url": "tg://proxy?server=85.133.196.35&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
+    "server": "samecore.sincevidaokthen.co.uk",
+    "port": 443,
+    "secret": "ca2a359591ad2004613c455c1f4d8d90",
+    "url": "tg://proxy?server=samecore.sincevidaokthen.co.uk&port=443&secret=ca2a359591ad2004613c455c1f4d8d90"
   },
   {
-    "server": "galaxy.valencaroast.com",
-    "port": 8443,
-    "secret": "ee18d6f7408c9eaba7ad56afaa88c4de0c67616c6178792e76616c656e6361726f6173742e636f6d",
-    "url": "tg://proxy?server=galaxy.valencaroast.com&port=8443&secret=ee18d6f7408c9eaba7ad56afaa88c4de0c67616c6178792e76616c656e6361726f6173742e636f6d"
+    "server": "hide.sincevidaokthen.co.uk",
+    "port": 443,
+    "secret": "15b83ef5e77d275f178d060abf6abeca",
+    "url": "tg://proxy?server=hide.sincevidaokthen.co.uk&port=443&secret=15b83ef5e77d275f178d060abf6abeca"
   }
 ]
