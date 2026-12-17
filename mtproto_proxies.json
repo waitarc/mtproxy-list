@@ -1,20 +1,20 @@
 [
   {
-    "server": "mobile.prxtg.top",
-    "port": 443,
-    "secret": "ee8ae40a2aa7554a058f3340b6449e4e666d6f62696c652e70727874672e746f70",
-    "url": "tg://proxy?server=mobile.prxtg.top&port=443&secret=ee8ae40a2aa7554a058f3340b6449e4e666d6f62696c652e70727874672e746f70"
+    "server": "web.mtp-roto.info",
+    "port": 8443,
+    "secret": "EERighJJvXrFGRMCIMjdCQ",
+    "url": "tg://proxy?server=web.mtp-roto.info&port=8443&secret=EERighJJvXrFGRMCIMjdCQ"
   },
   {
-    "server": "samecore.sincevidaokthen.co.uk",
-    "port": 443,
-    "secret": "ca2a359591ad2004613c455c1f4d8d90",
-    "url": "tg://proxy?server=samecore.sincevidaokthen.co.uk&port=443&secret=ca2a359591ad2004613c455c1f4d8d90"
+    "server": "anchorpolar.brenktech.com",
+    "port": 8443,
+    "secret": "ee801b67c6a7ac77c031e32ba25b838100616e63686f72706f6c61722e6272656e6b746563682e636f6d",
+    "url": "tg://proxy?server=anchorpolar.brenktech.com&port=8443&secret=ee801b67c6a7ac77c031e32ba25b838100616e63686f72706f6c61722e6272656e6b746563682e636f6d"
   },
   {
-    "server": "hide.sincevidaokthen.co.uk",
-    "port": 443,
-    "secret": "15b83ef5e77d275f178d060abf6abeca",
-    "url": "tg://proxy?server=hide.sincevidaokthen.co.uk&port=443&secret=15b83ef5e77d275f178d060abf6abeca"
+    "server": "apple.brenktech.com",
+    "port": 8443,
+    "secret": "ee801b67c6a7ac77c031e32ba25b8381006170706c652e6272656e6b746563682e636f6d",
+    "url": "tg://proxy?server=apple.brenktech.com&port=8443&secret=ee801b67c6a7ac77c031e32ba25b8381006170706c652e6272656e6b746563682e636f6d"
   }
 ]
