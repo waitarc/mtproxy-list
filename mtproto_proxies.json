@@ -1,20 +1,20 @@
 [
   {
-    "server": "strait-of-hormuz.ir.bcsadwtgd.info",
-    "port": 7443,
-    "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-    "url": "tg://proxy?server=strait-of-hormuz.ir.bcsadwtgd.info&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ"
+    "server": "85.133.219.45",
+    "port": 8443,
+    "secret": "EERighJJvXrFGRMCIMJdCQ",
+    "url": "tg://proxy?server=85.133.219.45&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
   },
   {
-    "server": "yaghoub.leys.safari.ir.igakwvwa.info",
-    "port": 7443,
-    "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-    "url": "tg://proxy?server=yaghoub.leys.safari.ir.igakwvwa.info&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ"
+    "server": "onyxfalcon.brenktech.com",
+    "port": 8443,
+    "secret": "ee01cb705ac16af09f9f3589641fa056046f6e797866616c636f6e2e6272656e6b746563682e636f6d",
+    "url": "tg://proxy?server=onyxfalcon.brenktech.com&port=8443&secret=ee01cb705ac16af09f9f3589641fa056046f6e797866616c636f6e2e6272656e6b746563682e636f6d"
   },
   {
-    "server": "media.rabotaet.online",
-    "port": 443,
-    "secret": "ee12e7e5f961f258b04af168a1cba6318a6b696d612e7261626f746165742e6f6e6c696e65",
-    "url": "tg://proxy?server=media.rabotaet.online&port=443&secret=ee12e7e5f961f258b04af168a1cba6318a6b696d612e7261626f746165742e6f6e6c696e65"
+    "server": "otterfern.brenktech.com",
+    "port": 8443,
+    "secret": "ee01cb705ac16af09f9f3589641fa056046f747465726665726e2e6272656e6b746563682e636f6d",
+    "url": "tg://proxy?server=otterfern.brenktech.com&port=8443&secret=ee01cb705ac16af09f9f3589641fa056046f747465726665726e2e6272656e6b746563682e636f6d"
   }
 ]
