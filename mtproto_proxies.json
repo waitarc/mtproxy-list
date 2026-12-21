@@ -1,20 +1,20 @@
 [
   {
-    "server": "mist.tarvenlogic.com",
+    "server": "web.mtp-roto.info",
     "port": 8443,
-    "secret": "eee3c6c602fd02398dae83e20af80c7bc16d6973742e74617276656e6c6f6769632e636f6d",
-    "url": "tg://proxy?server=mist.tarvenlogic.com&port=8443&secret=eee3c6c602fd02398dae83e20af80c7bc16d6973742e74617276656e6c6f6769632e636f6d"
+    "secret": "EERighJJvXrFGRMCIMjdCQ",
+    "url": "tg://proxy?server=web.mtp-roto.info&port=8443&secret=EERighJJvXrFGRMCIMjdCQ"
   },
   {
-    "server": "alderridge.brenktech.com",
+    "server": "web.my-miner.info",
     "port": 8443,
-    "secret": "eee3c6c602fd02398dae83e20af80c7bc1616c64657272696467652e6272656e6b746563682e636f6d",
-    "url": "tg://proxy?server=alderridge.brenktech.com&port=8443&secret=eee3c6c602fd02398dae83e20af80c7bc1616c64657272696467652e6272656e6b746563682e636f6d"
+    "secret": "EERighJJvXrFGRMCIMjdCQ",
+    "url": "tg://proxy?server=web.my-miner.info&port=8443&secret=EERighJJvXrFGRMCIMjdCQ"
   },
   {
-    "server": "handmadeisf.ir",
-    "port": 443,
-    "secret": "7ddae5ef563e37c0c7e23c0b3300f287",
-    "url": "tg://proxy?server=handmadeisf.ir&port=443&secret=7ddae5ef563e37c0c7e23c0b3300f287"
+    "server": "bimeh.my-moon.co.uk",
+    "port": 8443,
+    "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+    "url": "tg://proxy?server=bimeh.my-moon.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ"
   }
 ]
