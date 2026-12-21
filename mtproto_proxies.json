@@ -1,20 +1,20 @@
 [
   {
-    "server": "62.60.223.30",
-    "port": 8080,
-    "secret": "EERighJJvXrFGRMCIMJdCQ",
-    "url": "tg://proxy?server=62.60.223.30&port=8080&secret=EERighJJvXrFGRMCIMJdCQ"
+    "server": "mist.tarvenlogic.com",
+    "port": 8443,
+    "secret": "eee3c6c602fd02398dae83e20af80c7bc16d6973742e74617276656e6c6f6769632e636f6d",
+    "url": "tg://proxy?server=mist.tarvenlogic.com&port=8443&secret=eee3c6c602fd02398dae83e20af80c7bc16d6973742e74617276656e6c6f6769632e636f6d"
   },
   {
-    "server": "62.60.223.35",
-    "port": 8080,
-    "secret": "EERighJJvXrFGRMCIMJdCQ",
-    "url": "tg://proxy?server=62.60.223.35&port=8080&secret=EERighJJvXrFGRMCIMJdCQ"
+    "server": "alderridge.brenktech.com",
+    "port": 8443,
+    "secret": "eee3c6c602fd02398dae83e20af80c7bc1616c64657272696467652e6272656e6b746563682e636f6d",
+    "url": "tg://proxy?server=alderridge.brenktech.com&port=8443&secret=eee3c6c602fd02398dae83e20af80c7bc1616c64657272696467652e6272656e6b746563682e636f6d"
   },
   {
-    "server": "edgespindle.org",
+    "server": "handmadeisf.ir",
     "port": 443,
-    "secret": "eebec6acb2a5464709485d7cbeedd8612b686f66662e7275",
-    "url": "tg://proxy?server=edgespindle.org&port=443&secret=eebec6acb2a5464709485d7cbeedd8612b686f66662e7275"
+    "secret": "7ddae5ef563e37c0c7e23c0b3300f287",
+    "url": "tg://proxy?server=handmadeisf.ir&port=443&secret=7ddae5ef563e37c0c7e23c0b3300f287"
   }
 ]
