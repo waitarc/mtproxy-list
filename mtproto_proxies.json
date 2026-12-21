@@ -1,20 +1,20 @@
 [
   {
-    "server": "62.60.223.55",
+    "server": "62.60.223.30",
     "port": 8080,
     "secret": "EERighJJvXrFGRMCIMJdCQ",
-    "url": "tg://proxy?server=62.60.223.55&port=8080&secret=EERighJJvXrFGRMCIMJdCQ"
+    "url": "tg://proxy?server=62.60.223.30&port=8080&secret=EERighJJvXrFGRMCIMJdCQ"
   },
   {
-    "server": "62.60.223.60",
+    "server": "62.60.223.35",
     "port": 8080,
     "secret": "EERighJJvXrFGRMCIMJdCQ",
-    "url": "tg://proxy?server=62.60.223.60&port=8080&secret=EERighJJvXrFGRMCIMJdCQ"
+    "url": "tg://proxy?server=62.60.223.35&port=8080&secret=EERighJJvXrFGRMCIMJdCQ"
   },
   {
-    "server": "85.133.196.65",
-    "port": 8443,
-    "secret": "EERighJJvXrFGRMCIMJdCQ",
-    "url": "tg://proxy?server=85.133.196.65&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
+    "server": "edgespindle.org",
+    "port": 443,
+    "secret": "eebec6acb2a5464709485d7cbeedd8612b686f66662e7275",
+    "url": "tg://proxy?server=edgespindle.org&port=443&secret=eebec6acb2a5464709485d7cbeedd8612b686f66662e7275"
   }
 ]
