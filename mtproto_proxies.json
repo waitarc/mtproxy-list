@@ -1,20 +1,20 @@
 [
   {
-    "server": "62.60.223.10",
-    "port": 8080,
-    "secret": "EERighJJvXrFGRMCIMJdCQ",
-    "url": "tg://proxy?server=62.60.223.10&port=8080&secret=EERighJJvXrFGRMCIMJdCQ"
+    "server": "cdncrest.org",
+    "port": 443,
+    "secret": "eef552bc71f558e74dcdd4300a950b493c686f66662e7275",
+    "url": "tg://proxy?server=cdncrest.org&port=443&secret=eef552bc71f558e74dcdd4300a950b493c686f66662e7275"
   },
   {
-    "server": "62.60.223.60",
-    "port": 8080,
-    "secret": "EERighJJvXrFGRMCIMJdCQ",
-    "url": "tg://proxy?server=62.60.223.60&port=8080&secret=EERighJJvXrFGRMCIMJdCQ"
+    "server": "cdncoast.com",
+    "port": 443,
+    "secret": "eea0802366dd565a104bdfb2f9e390c2d4686f66662e7275",
+    "url": "tg://proxy?server=cdncoast.com&port=443&secret=eea0802366dd565a104bdfb2f9e390c2d4686f66662e7275"
   },
   {
-    "server": "62.60.223.55",
-    "port": 8080,
-    "secret": "EERighJJvXrFGRMCIMJdCQ",
-    "url": "tg://proxy?server=62.60.223.55&port=8080&secret=EERighJJvXrFGRMCIMJdCQ"
+    "server": "cdncove.com",
+    "port": 443,
+    "secret": "eea9bf6807ab1fccfb24817bcb05189bf3686f66662e7275",
+    "url": "tg://proxy?server=cdncove.com&port=443&secret=eea9bf6807ab1fccfb24817bcb05189bf3686f66662e7275"
   }
 ]
