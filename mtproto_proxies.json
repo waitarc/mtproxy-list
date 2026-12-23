@@ -1,20 +1,20 @@
 [
   {
-    "server": "proxtstar.live",
+    "server": "dota2top.shop",
     "port": 443,
     "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
-    "url": "tg://proxy?server=proxtstar.live&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275"
+    "url": "tg://proxy?server=dota2top.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275"
   },
   {
-    "server": "65.109.248.81",
-    "port": 8443,
-    "secret": "dd104462821249bd7ac519130220c25d09",
-    "url": "tg://proxy?server=65.109.248.81&port=8443&secret=dd104462821249bd7ac519130220c25d09"
+    "server": "62.60.223.55",
+    "port": 8080,
+    "secret": "EERighJJvXrFGRMCIMJdCQ",
+    "url": "tg://proxy?server=62.60.223.55&port=8080&secret=EERighJJvXrFGRMCIMJdCQ"
   },
   {
-    "server": "matrixxx.vip",
-    "port": 443,
-    "secret": "eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970",
-    "url": "tg://proxy?server=matrixxx.vip&port=443&secret=eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970"
+    "server": "62.60.223.70",
+    "port": 8080,
+    "secret": "EERighJJvXrFGRMCIMJdCQ",
+    "url": "tg://proxy?server=62.60.223.70&port=8080&secret=EERighJJvXrFGRMCIMJdCQ"
   }
 ]
