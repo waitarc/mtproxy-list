@@ -1,20 +1,20 @@
 [
   {
-    "server": "ad1.arixo.shop",
+    "server": "blossomdune.brenktech.com",
+    "port": 8443,
+    "secret": "ee54dfb7a5854011f39c784a830829be68626c6f73736f6d64756e652e6272656e6b746563682e636f6d",
+    "url": "tg://proxy?server=blossomdune.brenktech.com&port=8443&secret=ee54dfb7a5854011f39c784a830829be68626c6f73736f6d64756e652e6272656e6b746563682e636f6d"
+  },
+  {
+    "server": "amberdawn.brenktech.com",
+    "port": 8443,
+    "secret": "ee54dfb7a5854011f39c784a830829be68616d6265726461776e2e6272656e6b746563682e636f6d",
+    "url": "tg://proxy?server=amberdawn.brenktech.com&port=8443&secret=ee54dfb7a5854011f39c784a830829be68616d6265726461776e2e6272656e6b746563682e636f6d"
+  },
+  {
+    "server": "megaconnect.click",
     "port": 443,
-    "secret": "eee09f46368021f91b92ad3dea14c7ac896164312e617269786f2e73686f70",
-    "url": "tg://proxy?server=ad1.arixo.shop&port=443&secret=eee09f46368021f91b92ad3dea14c7ac896164312e617269786f2e73686f70"
-  },
-  {
-    "server": "85.133.219.47",
-    "port": 8443,
-    "secret": "EERighJJvXrFGRMCIMJdCQ",
-    "url": "tg://proxy?server=85.133.219.47&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
-    "server": "85.133.219.17",
-    "port": 8443,
-    "secret": "EERighJJvXrFGRMCIMJdCQ",
-    "url": "tg://proxy?server=85.133.219.17&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
+    "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
+    "url": "tg://proxy?server=megaconnect.click&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275"
   }
 ]
