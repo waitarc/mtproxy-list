@@ -1,20 +1,20 @@
 [
   {
-    "server": "mobile.prxtg.top",
-    "port": 443,
-    "secret": "ee8ae40a2aa7554a058f3340b6449e4e666d6f62696c652e70727874672e746f70",
-    "url": "tg://proxy?server=mobile.prxtg.top&port=443&secret=ee8ae40a2aa7554a058f3340b6449e4e666d6f62696c652e70727874672e746f70"
-  },
-  {
-    "server": "185.19.40.108",
-    "port": 4455,
-    "secret": "dd104462821249bd7ac519130220c25d09",
-    "url": "tg://proxy?server=185.19.40.108&port=4455&secret=dd104462821249bd7ac519130220c25d09"
-  },
-  {
-    "server": "45.94.31.240",
+    "server": "45.94.31.200",
     "port": 443,
     "secret": "EERighJJvXrFGRMCIMJdCQ",
-    "url": "tg://proxy?server=45.94.31.240&port=443&secret=EERighJJvXrFGRMCIMJdCQ"
+    "url": "tg://proxy?server=45.94.31.200&port=443&secret=EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
+    "server": "www.prxtg.top",
+    "port": 443,
+    "secret": "ee4274afdce63c4c3a2b341bad09220a047777772e70727874672e746f70",
+    "url": "tg://proxy?server=www.prxtg.top&port=443&secret=ee4274afdce63c4c3a2b341bad09220a047777772e70727874672e746f70"
+  },
+  {
+    "server": "arash-kamangir.ir.igakwvwa.info",
+    "port": 7443,
+    "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+    "url": "tg://proxy?server=arash-kamangir.ir.igakwvwa.info&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ"
   }
 ]
