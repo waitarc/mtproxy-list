@@ -1,20 +1,20 @@
 [
   {
-    "server": "85.133.196.65",
+    "server": "jams.quincebarn.com",
     "port": 8443,
-    "secret": "EERighJJvXrFGRMCIMJdCQ",
-    "url": "tg://proxy?server=85.133.196.65&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
+    "secret": "eebeffee0a0a710b522f3c2ed78712d4c372697665722e6b657374726f627974652e636f6d",
+    "url": "tg://proxy?server=jams.quincebarn.com&port=8443&secret=eebeffee0a0a710b522f3c2ed78712d4c372697665722e6b657374726f627974652e636f6d"
   },
   {
-    "server": "62.60.223.125",
+    "server": "pastry.lanternloaf.com",
     "port": 8443,
-    "secret": "EERighJJvXrFGRMCIMJdCQ",
-    "url": "tg://proxy?server=62.60.223.125&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
+    "secret": "eebeffee0a0a710b522f3c2ed78712d4c36865617468706174682e646f726e61766f6c742e636f6d",
+    "url": "tg://proxy?server=pastry.lanternloaf.com&port=8443&secret=eebeffee0a0a710b522f3c2ed78712d4c36865617468706174682e646f726e61766f6c742e636f6d"
   },
   {
-    "server": "vseti.lol",
-    "port": 443,
-    "secret": "ee2a2fde6145109dee685fb20442f2012376736574692e6c6f6c",
-    "url": "tg://proxy?server=vseti.lol&port=443&secret=ee2a2fde6145109dee685fb20442f2012376736574692e6c6f6c"
+    "server": "85.133.196.150",
+    "port": 8443,
+    "secret": "EERighJJvXrFGRMCIMJdCQ",
+    "url": "tg://proxy?server=85.133.196.150&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
   }
 ]
