@@ -1,20 +1,20 @@
 [
   {
-    "server": "boost.fastprx.top",
-    "port": 443,
-    "secret": "ee5099fb539ecaf232c0f374bfcefd0265626f6f73742e666173747072782e746f70",
-    "url": "tg://proxy?server=boost.fastprx.top&port=443&secret=ee5099fb539ecaf232c0f374bfcefd0265626f6f73742e666173747072782e746f70"
-  },
-  {
-    "server": "pooriyaye-vali.ir.igakwvwa.info",
+    "server": "ariobarzanes.ir.igakwvwa.info",
     "port": 7443,
     "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-    "url": "tg://proxy?server=pooriyaye-vali.ir.igakwvwa.info&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ"
+    "url": "tg://proxy?server=ariobarzanes.ir.igakwvwa.info&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
-    "server": "max.fastprx.top",
+    "server": "194.120.230.26",
     "port": 443,
-    "secret": "eecfa453767a4b15622b61914eced57051706574726f766963682e7275",
-    "url": "tg://proxy?server=max.fastprx.top&port=443&secret=eecfa453767a4b15622b61914eced57051706574726f766963682e7275"
+    "secret": "3XnnAQIAAQAH8AMDhuJMOt0",
+    "url": "tg://proxy?server=194.120.230.26&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0"
+  },
+  {
+    "server": "176.65.135.69",
+    "port": 443,
+    "secret": "3XnnAQIAAQAH8AMDhuJMOt0",
+    "url": "tg://proxy?server=176.65.135.69&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0"
   }
 ]
