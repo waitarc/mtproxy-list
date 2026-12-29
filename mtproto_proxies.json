@@ -1,20 +1,20 @@
 [
   {
-    "server": "top.fastprx.top",
-    "port": 443,
-    "secret": "ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275",
-    "url": "tg://proxy?server=top.fastprx.top&port=443&secret=ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275"
+    "server": "gallery.harborkiln.com",
+    "port": 8443,
+    "secret": "eec2dfc4ef6b76197ee6b0cbe801a024f162617972696467652e76616c656e6361726f6173742e636f6d",
+    "url": "tg://proxy?server=gallery.harborkiln.com&port=8443&secret=eec2dfc4ef6b76197ee6b0cbe801a024f162617972696467652e76616c656e6361726f6173742e636f6d"
   },
   {
-    "server": "62.60.223.30",
-    "port": 8080,
-    "secret": "EERighJJvXrFGRMCIMJdCQ",
-    "url": "tg://proxy?server=62.60.223.30&port=8080&secret=EERighJJvXrFGRMCIMJdCQ"
+    "server": "cafe.orchardloaf.com",
+    "port": 8443,
+    "secret": "eec2dfc4ef6b76197ee6b0cbe801a024f16d69737472696467652e76616c656e6361726f6173742e636f6d",
+    "url": "tg://proxy?server=cafe.orchardloaf.com&port=8443&secret=eec2dfc4ef6b76197ee6b0cbe801a024f16d69737472696467652e76616c656e6361726f6173742e636f6d"
   },
   {
-    "server": "85.133.196.65",
+    "server": "85.133.219.133",
     "port": 8443,
     "secret": "EERighJJvXrFGRMCIMJdCQ",
-    "url": "tg://proxy?server=85.133.196.65&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
+    "url": "tg://proxy?server=85.133.219.133&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
   }
 ]
