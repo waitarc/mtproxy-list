@@ -1,20 +1,20 @@
 [
   {
-    "server": "max.fastprx.top",
-    "port": 443,
-    "secret": "eecfa453767a4b15622b61914eced57051706574726f766963682e7275",
-    "url": "tg://proxy?server=max.fastprx.top&port=443&secret=eecfa453767a4b15622b61914eced57051706574726f766963682e7275"
+    "server": "pastry.lanternloaf.com",
+    "port": 8443,
+    "secret": "eea4aa4dfde86dffb0ebcd0e0974c6ec8c6865617468706174682e646f726e61766f6c742e636f6d",
+    "url": "tg://proxy?server=pastry.lanternloaf.com&port=8443&secret=eea4aa4dfde86dffb0ebcd0e0974c6ec8c6865617468706174682e646f726e61766f6c742e636f6d"
   },
   {
-    "server": "85.133.219.136",
+    "server": "web.my-miner.info",
     "port": 8443,
-    "secret": "EERighJJvXrFGRMCIMJdCQ",
-    "url": "tg://proxy?server=85.133.219.136&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
+    "secret": "EERighJJvXrFGRMCIMjdCQ",
+    "url": "tg://proxy?server=web.my-miner.info&port=8443&secret=EERighJJvXrFGRMCIMjdCQ"
   },
   {
-    "server": "orchard.quincebarn.com",
+    "server": "api.my-miner.info",
     "port": 8443,
-    "secret": "eea4aa4dfde86dffb0ebcd0e0974c6ec8c72697665722e6b657374726f627974652e636f6d",
-    "url": "tg://proxy?server=orchard.quincebarn.com&port=8443&secret=eea4aa4dfde86dffb0ebcd0e0974c6ec8c72697665722e6b657374726f627974652e636f6d"
+    "secret": "EERighJJvXrFGRMCIMjdCQ",
+    "url": "tg://proxy?server=api.my-miner.info&port=8443&secret=EERighJJvXrFGRMCIMjdCQ"
   }
 ]
