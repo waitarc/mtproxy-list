@@ -1,20 +1,20 @@
 [
   {
-    "server": "45.94.31.240",
+    "server": "xxxxxxxxxxxxxx.top",
     "port": 443,
-    "secret": "EERighJJvXrFGRMCIMJdCQ",
-    "url": "tg://proxy?server=45.94.31.240&port=443&secret=EERighJJvXrFGRMCIMJdCQ"
+    "secret": "ee7878787878787878b66e57cc03438ef678787878787878787878787878782e746f70",
+    "url": "tg://proxy?server=xxxxxxxxxxxxxx.top&port=443&secret=ee7878787878787878b66e57cc03438ef678787878787878787878787878782e746f70"
   },
   {
-    "server": "45.94.31.200",
+    "server": "zzzzzzzzzzzzzzzz.top",
     "port": 443,
-    "secret": "EERighJJvXrFGRMCIMJdCQ",
-    "url": "tg://proxy?server=45.94.31.200&port=443&secret=EERighJJvXrFGRMCIMJdCQ"
+    "secret": "ee7a7a7a7a7a7a7a7a32dee75c442b80cb7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a2e746f70",
+    "url": "tg://proxy?server=zzzzzzzzzzzzzzzz.top&port=443&secret=ee7a7a7a7a7a7a7a7a32dee75c442b80cb7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a2e746f70"
   },
   {
-    "server": "185.19.40.108",
+    "server": "185.19.40.94",
     "port": 4455,
     "secret": "dd104462821249bd7ac519130220c25d09",
-    "url": "tg://proxy?server=185.19.40.108&port=4455&secret=dd104462821249bd7ac519130220c25d09"
+    "url": "tg://proxy?server=185.19.40.94&port=4455&secret=dd104462821249bd7ac519130220c25d09"
   }
 ]
