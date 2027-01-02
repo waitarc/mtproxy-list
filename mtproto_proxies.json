@@ -1,20 +1,20 @@
 [
   {
-    "server": "e3fand.fesgheli.co.uk",
-    "port": 8443,
-    "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-    "url": "tg://proxy?server=e3fand.fesgheli.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ"
+    "server": "xxxxxxxxxxxxxx.top",
+    "port": 443,
+    "secret": "ee7878787878787878b66e57cc03438ef678787878787878787878787878782e746f70",
+    "url": "tg://proxy?server=xxxxxxxxxxxxxx.top&port=443&secret=ee7878787878787878b66e57cc03438ef678787878787878787878787878782e746f70"
   },
   {
-    "server": "bimeh.my-moon.co.uk",
-    "port": 8443,
-    "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-    "url": "tg://proxy?server=bimeh.my-moon.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ"
+    "server": "zzzzzzzzzzzzzzzz.top",
+    "port": 443,
+    "secret": "ee7a7a7a7a7a7a7a7a32dee75c442b80cb7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a2e746f70",
+    "url": "tg://proxy?server=zzzzzzzzzzzzzzzz.top&port=443&secret=ee7a7a7a7a7a7a7a7a32dee75c442b80cb7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a2e746f70"
   },
   {
-    "server": "speed.runserver.co.uk",
+    "server": "quincebarn.com",
     "port": 8443,
-    "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-    "url": "tg://proxy?server=speed.runserver.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ"
+    "secret": "ee42fe47b27cb87bff96aaa561e2cceab17175696e63656261726e2e636f6d",
+    "url": "tg://proxy?server=quincebarn.com&port=8443&secret=ee42fe47b27cb87bff96aaa561e2cceab17175696e63656261726e2e636f6d"
   }
 ]
